@@ -17,3 +17,12 @@ main{overflow:clip}.hero{grid-template-columns:1fr 1.12fr;gap:14px;min-height:68
 @media(max-width:700px){.hero{display:flex;min-height:0;gap:32px;padding-bottom:85px}.scene-v2{height:360px;margin:0 0 0 6px;padding:0}.shape-peach{top:12%;height:75%;width:87%;left:5%}.shape-sage{height:49%;bottom:0;right:-1%}.scene-v2 .letter-float{width:110%;left:-9%;top:-5px}.scene-v2 .portrait{height:280px;width:64%;right:-3%;bottom:-26px}.scene-v2 .photo-caption{bottom:-54px;font-size:11px;right:0}.scene-star{width:75px;height:110px;left:-5px;bottom:-6%}.catalog-accent{width:65px;height:100px;right:4px;top:8px;opacity:.5}.how-accent{width:65px;height:100px;right:-16px;top:140px;opacity:.65}.catalog .section-heading{padding-right:45px}.how h2{position:relative;z-index:2}.request-heart{bottom:-38px}.accent-orbit{right:-170px}}
 @media(prefers-reduced-motion:reduce){.scene-v2 .letter-float,.scene-v2 .letter-float img{transform:none!important}.letter-ribbons{display:none}}
 .scene-v2 .letter-canvas{visibility:hidden}.scene-v2 .has-canvas .letter-canvas{visibility:visible}
+/* Final composition: the portrait starts below the last word, not over W/R.
+   Vertical percentage margin is relative to scene width, as is letter height. */
+.scene-v2{height:auto;aspect-ratio:.86}
+.scene-v2 .portrait{top:0;bottom:auto;margin-top:75%;height:280px;width:44%;right:-3%}
+.scene-v2 .shape-sage{height:39%;bottom:-18px;right:-2%;width:61%;border-radius:38% 38% 18% 24%}
+.scene-v2 .photo-caption{bottom:-53px}
+@media(min-width:1500px){.scene-v2 .portrait{height:290px}}
+@media(min-width:701px) and (max-width:1050px){.scene-v2{aspect-ratio:.74}.scene-v2 .portrait{margin-top:82%;height:250px;width:48%}}
+@media(max-width:700px){.scene-v2{height:535px;aspect-ratio:auto}.scene-v2 .portrait{margin-top:77%;height:275px;width:58%;right:0}.scene-v2 .shape-sage{height:51%;bottom:0;right:0;width:67%}.scene-v2 .photo-caption{bottom:-26px}.scene-v2 .scene-star{bottom:6%}}
