@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 300" fill="none"><path d="M54-8C123 34 8 48 52 80S119 109 62 142S10 184 58 208S97 246 65 307" stroke="#c65443" stroke-width="3"/><path d="M57-8C126 34 11 48 55 80S122 109 65 142S13 184 61 208S100 246 68 307" stroke="#f3bb91" stroke-width="1"/><path d="M114-12C47 17 158 57 112 90S54 128 111 164S146 213 99 252" stroke="#bc9950" stroke-width="2"/><path d="M19 48C73 73-3 116 25 144S78 191 20 228" stroke="#288d84" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 300" fill="none">
+<defs>
+<linearGradient id="coral" x1="40" y1="0" x2="130" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#9c292d"/><stop offset=".22" stop-color="#df5349"/><stop offset=".48" stop-color="#ffb49a"/><stop offset=".62" stop-color="#f6826b"/><stop offset="1" stop-color="#b33335"/></linearGradient>
+<linearGradient id="back" x1="35" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#8d3030"/><stop offset=".48" stop-color="#e27159"/><stop offset="1" stop-color="#7e292c"/></linearGradient>
+<linearGradient id="gold" x1="80" y1="0" x2="150" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#ac773c"/><stop offset=".42" stop-color="#fff0b8"/><stop offset=".65" stop-color="#e5b46d"/><stop offset="1" stop-color="#98622e"/></linearGradient>
+<linearGradient id="teal" x1="20" y1="0" x2="80" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#226d65"/><stop offset=".48" stop-color="#a9e3ce"/><stop offset=".7" stop-color="#58ab99"/><stop offset="1" stop-color="#21665d"/></linearGradient>
+</defs>
+<path d="M121 4C24 19 18 62 99 81C152 94 143 119 81 137C15 157 19 198 88 217C143 232 131 267 51 288L58 300C159 278 166 225 98 203C49 187 51 168 100 153C182 128 174 80 112 65C64 53 62 35 128 23Z" fill="url(#coral)"/>
+<path d="M99 81C152 94 143 119 81 137L100 153C182 128 174 80 112 65C140 80 140 89 99 81Z" fill="url(#back)"/>
+<path d="M88 217C143 232 131 267 51 288L58 300C159 278 166 225 98 203C125 215 123 225 88 217Z" fill="url(#back)"/>
+<path d="M122 8C42 23 37 53 107 71M87 143C30 161 32 190 93 209M56 293C104 280 131 262 132 245" stroke="#ffe0bd" stroke-opacity=".7" stroke-width="1.3"/>
+<path d="M145 36C92 58 96 87 134 104C161 118 140 146 112 160L119 172C160 151 177 115 143 95C113 78 114 66 151 48Z" fill="url(#gold)"/>
+<path d="M28 66C91 87 90 116 38 139C5 154 12 185 50 204L58 194C28 176 24 163 47 151C112 121 106 78 33 54Z" fill="url(#teal)"/>
+<path d="M31 59C93 81 98 114 43 143M147 41C106 60 103 80 137 100" stroke="#fff0ce" stroke-opacity=".65" stroke-width="1"/>
+</svg>

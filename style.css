@@ -21,3 +21,12 @@
 @media(max-width:700px){.hero-ribbon{width:63px;height:175px}.ribbon-left{left:-2%;top:26%}.ribbon-right{right:-1%;top:7%}.winter-ribbon{width:65px;height:170px}.winter-ribbon-left{left:0;top:auto;bottom:110px}.winter-ribbon-right{right:0;top:auto;bottom:75px}.how-star{width:65px;height:95px;right:-16px;top:105px;opacity:.65}.portrait-window,.form-peach{left:16%;right:-1%;height:90%;bottom:0;width:auto}}
 @media(prefers-reduced-motion:reduce){.reveal-group.reveal-pending,.reveal-heading.reveal-pending .reveal-char{opacity:1!important;transform:none!important}.reveal-char,.reveal-group{transition:none!important}}
 .how-star{top:12px}.how .how-star{z-index:0}@media(max-width:700px){.how-star{right:-38px;top:10px;width:65px;height:95px}}
+
+/* v6: common portrait contour, satin surfaces and unobtrusive sticky navigation. */
+h1 .reveal-word,h1 .reveal-char{color:inherit}
+html{scroll-padding-top:116px}.header{position:sticky;top:0;background:#fbf6edf5;transition:transform 240ms ease;box-shadow:0 1px 0 #ded3c64d}.header.header-hidden{transform:translateY(-105%)}.header:focus-within,.header:has(.mobile-menu[open]){transform:none}
+.portrait-window,.form-peach{left:15%;right:-2%;height:95%}.hero-bouquet{width:112%;left:-8%;top:-8%}
+.hero-ribbon,.winter-ribbon{width:102px;height:245px;opacity:.95}.ribbon-right,.winter-ribbon-right{rotate:14deg}.ribbon-left{rotate:-12deg}
+.winter-copy>p{max-width:430px;line-height:1.65}.winter-offer{display:table;padding:7px 13px;margin:0 0 23px;border:1px solid #e6c29d70;border-radius:10px;background:#f7d8af18;color:#ffe1b9;font-size:14px;font-weight:600}.winter-photo{border-radius:0;object-fit:contain;object-position:center bottom}
+@media(max-width:700px){html{scroll-padding-top:94px}.portrait-window,.form-peach{left:11%;right:-2%;height:96%;bottom:0}.hero-bouquet{width:116%;left:-9%;top:-9%}.hero-ribbon{width:72px;height:185px}.winter-ribbon{width:70px;height:185px}.winter-photo{width:100%;height:auto;max-height:420px;aspect-ratio:4/5;margin:5px auto 0;border-radius:0;object-fit:contain}.winter-offer{font-size:13px;margin-bottom:20px}.winter-copy>p{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.header{transition:none}}
