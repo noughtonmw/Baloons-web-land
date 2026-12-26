@@ -37,3 +37,8 @@ html{scroll-padding-top:116px}.header{position:sticky;top:0;background:#fbf6edf5
 .hero-ribbon,.winter-ribbon{max-width:none;object-fit:contain;height:auto;opacity:1;pointer-events:none;filter:drop-shadow(3px 10px 7px #55213530)}.hero-ribbon.ribbon-right{width:112%;height:auto;left:-4%;right:auto;top:auto;bottom:1%;rotate:-15deg;z-index:4}.winter-ribbon.winter-ribbon-right{width:370px;height:auto;right:-65px;left:auto;top:auto;bottom:16px;rotate:-24deg;z-index:1}.gift-ribbon{height:115px;margin:-12px auto -25px;opacity:1}.gift-ribbon img{position:absolute;width:570px;max-width:none;height:auto;left:-110px;top:-35px;rotate:9deg;filter:drop-shadow(3px 10px 7px #55213525)}
 @media(max-width:700px){.hero .reveal-char{transition-duration:760ms}.hero-ribbon.ribbon-right{width:116%;left:-6%;bottom:0;top:auto;rotate:-16deg}.winter-ribbon.winter-ribbon-right{width:270px;right:-85px;bottom:4px;top:auto;rotate:-28deg}.gift-ribbon{height:80px;margin:-5px auto -20px}.gift-ribbon img{width:410px;left:-110px;top:-22px}}
 @media(prefers-reduced-motion:reduce){.hero-boot .hero-copy,.hero-boot .hero-art{visibility:visible}.hero .reveal-char,.hero .reveal-group{transition:none!important}}
+
+/* v8: copper satin, compact CTA label and a local anchor focus indicator. */
+.hero-ribbon,.winter-ribbon,.gift-ribbon img{filter:hue-rotate(25deg) saturate(.8) brightness(1.65) drop-shadow(3px 10px 7px #55213530)}
+.hero-ribbon.ribbon-right{width:67%;left:-7%;bottom:-4%;z-index:2}.hero-catalog>.button-label{display:block;white-space:nowrap}
+@media(max-width:700px){.hero-ribbon.ribbon-right{width:70%;left:-5%;bottom:-3%;z-index:2}#catalog:focus-visible{outline:none}#catalog:focus-visible>.section-heading h2{outline:2px solid var(--teal);outline-offset:7px;border-radius:4px}}
