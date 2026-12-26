@@ -4,7 +4,7 @@ function filter(category){let count=0;document.querySelectorAll('.product').forE
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));
 document.querySelectorAll('[data-filter-link]').forEach(a=>a.addEventListener('click',()=>filter(a.dataset.filterLink)));
 document.querySelectorAll('[data-select]').forEach(b=>b.addEventListener('click',()=>{const item=sets[b.dataset.select];if(!item)return;const selected=document.querySelector('#selected-set');selected.textContent=`Выбран набор «${item.name}» — ${item.price}.`;document.querySelector('#contacts').scrollIntoView({behavior:reduce.matches?'instant':'smooth',block:'center'});selected.focus({preventScroll:true})}));
-document.querySelectorAll('.mobile-menu a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.mobile-menu').open=false}));
+document.querySelectorAll('.mobile-menu a').forEach(a=>a.addEventListener('click',()=>{document.querySelector('.mobile-menu').open=false;const target=document.querySelector(a.getAttribute('href'));if(target)target.focus({preventScroll:true})}));
 let scheduled=false;
 function parallax(){scheduled=false;document.querySelectorAll('[data-depth]').forEach(el=>{if(reduce.matches){el.style.transform='none';return}const r=el.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const y=Math.max(-12,Math.min(12,(innerHeight/2-r.top)*Number(el.dataset.depth)));el.style.transform=`translateY(${y}px)`})}
 addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(parallax)}},{passive:true});reduce.addEventListener('change',parallax);
