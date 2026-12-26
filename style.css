@@ -40,5 +40,5 @@ html{scroll-padding-top:116px}.header{position:sticky;top:0;background:#fbf6edf5
 
 /* v8: copper satin, compact CTA label and a local anchor focus indicator. */
 .hero-ribbon,.winter-ribbon,.gift-ribbon img{filter:hue-rotate(25deg) saturate(.8) brightness(1.65) drop-shadow(3px 10px 7px #55213530)}
-.hero-ribbon.ribbon-right{width:67%;left:-7%;bottom:-4%;z-index:2}.hero-catalog>.button-label{display:block;white-space:nowrap}
-@media(max-width:700px){.hero-ribbon.ribbon-right{width:70%;left:-5%;bottom:-3%;z-index:2}#catalog:focus-visible{outline:none}#catalog:focus-visible>.section-heading h2{outline:2px solid var(--teal);outline-offset:7px;border-radius:4px}}
+.hero-ribbon.ribbon-right{width:67%;left:-7%;bottom:26%;z-index:2}.hero-catalog>.button-label{display:block;white-space:nowrap}
+@media(max-width:700px){.hero-ribbon.ribbon-right{width:70%;left:-5%;bottom:26%;z-index:2}#catalog:focus-visible{outline:none}#catalog:focus-visible>.section-heading h2{outline:2px solid var(--teal);outline-offset:7px;border-radius:4px}}
