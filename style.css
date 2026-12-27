@@ -52,3 +52,11 @@ dialog{padding:0;border:0;border-radius:20px;width:min(940px,calc(100% - 32px));
 
 /* v11: a quiet editorial wordmark, confined to the header. */
 .header .logo>span{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.025em;line-height:1.08}
+
+/* V12 LIVE: compact navigation and input-aware neutral focus. Hero stays V11. */
+html{scroll-padding-top:84px}.header{height:72px;background:#f1eae0;gap:22px;box-shadow:0 1px 0 #d9cdbf80}.header .logo{gap:0;flex:none}.header .logo img{width:218px;height:58px}.desktop-nav{gap:23px}.header-cta{padding:10px 17px;font-size:13px}.footer .logo{gap:0}.footer .logo img{width:195px;height:52px}
+html[data-input] :focus-visible{outline:2px solid #6c5747;outline-offset:4px}#catalog:focus-visible{outline:none}#catalog:focus-visible>.section-heading h2{outline:2px solid #6c5747;outline-offset:7px;border-radius:4px}html[data-input="pointer"] :focus{outline:none!important}html[data-input="pointer"] #catalog:focus-visible>.section-heading h2{outline:none!important}
+.gift-ribbon{height:100px;margin:-20px auto 0;z-index:0}.gift-ribbon img{top:-60px}
+@media(max-width:900px){.header{height:66px;gap:16px}.header .logo img{width:198px;height:53px}.mobile-menu nav{top:50px}.mobile-menu summary{width:44px;height:44px;background:#e6d9ca}}
+@media(max-width:700px){html{scroll-padding-top:76px}.header{height:64px}.header .logo img{width:184px;height:49px}.gift-ribbon{height:70px;margin:-14px auto 0}.gift-ribbon img{top:-65px}}
+@media(max-width:340px){.header{padding-left:16px;padding-right:16px;gap:10px}.header .logo img{width:164px;height:44px}.mobile-menu summary{width:42px;height:42px}.mobile-menu nav{width:min(240px,calc(100vw - 32px))}}
