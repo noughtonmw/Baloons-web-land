@@ -35,3 +35,4 @@ function updateHeader(){const y=Math.max(0,window.scrollY),delta=y-lastScroll;la
 header?.addEventListener('focusin',showHeader);mobileMenu?.addEventListener('toggle',()=>{if(mobileMenu.open)showHeader()});
 function parallax(){scheduled=false;updateHeader();document.querySelectorAll('[data-depth]').forEach(el=>{if(reduce.matches){el.style.transform='none';return}const r=el.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const y=Math.max(-12,Math.min(12,(innerHeight/2-r.top)*Number(el.dataset.depth)));el.style.transform=`translateY(${y}px)`})}
 addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(parallax)}},{passive:true});reduce.addEventListener('change',parallax);
+
